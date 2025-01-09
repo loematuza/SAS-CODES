@@ -1,0 +1,162 @@
+/* Trivariate Analysis: Exercise */
+
+/*
+Problem 1
+
+Please take a look at the attached supply chain data.
+- Q: Analyze the distribution of product types across shipping methods and supplier regions. What is the most frequent combination of product type, shipping method, and supplier region?
+- A: Apparel sea South America
+- Q: Evaluate the defect rates across different product types and shipping methods. Which combination of product type and shipping method has the highest defect rate, on average?
+- A: Electronic Air
+- Q: Examine how the defect rate correlates with lead time across different shipping methods. Do you observe a connection between all three variables?
+- A:There is no relationship
+- Q: Investigate how lead time, defect rate, and order frequency correlate with each other. Are there relationships between all three variables?
+- A: There is no relationship
+- Q: Compare the lead time across different shipping methods. Which shipping method has the longest lead time, on average? (Hint: See previous lectures.)
+- A: Sea 29.7858689
+- Q: What is the overall average order frequency? (Hint: See previous lectures.)
+- A: 19.7916683
+*/
+proc import datafile="/home/u63994267/05-Trivariate/Trivariate Analysis-Exercise-Data1.csv" out=supply replace;
+guessingrows=max;
+run;
+
+/* Print data */
+proc print data=supply (obs=10);
+run;
+
+/* Calculate unique value counts of ProductType by ShippingMethod by SupplierRegion (3 categorical variables) */
+proc freq data= supply order=freq;
+  Tables ProductType*ShippingMethod*SupplierRegion / norow nocol nopercent;
+  run;
+
+/* 2 Categorical Variables & 1 Quantitative Variable */
+
+/* Calculate descriptive statistics of DefectRate (quantitative variable) by ProductType and ShippingMethod (2 categorical variables) */
+proc means data=supply;
+  class ProductType ShippingMethod;
+  var DefectRate;
+run;
+
+/* Plot DefectRate (quantitative variable) by ProductType and ShippingMethod (2 categorical variables) */
+proc sgpanel data=supply;
+panelby ProductType;
+vbox DefectRate/ category =ShippingMethod;
+run;
+
+/* Calculate correlation coefficients between LeadTime and DefectRate (2 quantitative variables) by ShippingMethod (categorical variable) */
+/* Need to first sort data by ShippingMethod (categorical variable) */
+proc sort data=supply;
+ by ShippingMethod;
+ run;
+
+proc corr data=supply;
+  by ShippingMethod;
+  var DefectRate LeadTime;
+  run;
+  
+  /* Calculate correlation coefficients between LeadTime, DefectRate, and OrderFrequency (3 quantitative variables) */
+proc corr data=supply;
+var LeadTime DefectRate OrderFrequency;
+run;
+
+/* Plot LeadTime, DefectRate, and OrderFrequency (3 quantitative variables) */
+proc sgplot data=supply;
+  scatter x=LeadTime y=DefectRate / colorresponse=OrderFrequency colormodel=TwoColorRamp;
+run; 
+
+/* Calculate descriptive statistics of LeadTime (quantitative variable) by ShippingMethod (categorical variable) */
+proc means data=supply;
+   class ShippingMethod;
+   var LeadTime;
+run;
+
+/* Plot LeadTime (quantitative variable) by ShippingMethod	 (categorical variable) */
+proc sgplot data=supply;
+   vbox LeadTime / category=ShippingMethod;
+run;
+
+/* Calculate descriptive statistics */
+proc means data=supply n nmiss mean std min median max;
+run;
+
+
+/*
+Problem 2
+
+Please take a look at the attached customer service data.
+- Q: Analyze the distribution of contact method, issue Type, and agent experience. What is the most frequent combination of contact method, issue Type, and agent experience?
+- A: Phone General Enquiry Mid-level
+- Q: Evaluate the customer satisfaction score across different issue types and contact methods. Which combination of issue type and contact method has the highest average customer satisfaction score?
+- A: General Enquiry Phone
+- Q: Examine how customer satisfaction score correlates with resolution time across different contact methods. Do you observe a connection between all three variables?
+- A: There is no significant relationship
+- Q: Investigate how resolution time, customer satisfaction score, and escalation count correlate with each other. Are there relationships between all three variables?
+- A: There is no significant relationship
+- Q: Compare the resolution time across different contact methods. Which contact method has the longest resolution time, on average? (Hint: See previous lectures.)
+- A: Phone
+- Q: What is the overall average customer satisfaction score? (Hint: See previous lectures.)
+- A: 3.4828514
+*/
+proc import datafile="/home/u63994267/05-Trivariate/Trivariate Analysis-Exercise-Data2.csv" out=customer replace;
+guessingrows=max;
+run;
+
+/* Print data */
+proc print data=customer (obs=10);
+run;
+
+/* Calculate unique value counts of ContactMethod by IssueType by AgentExperience (3 categorical variables) */
+proc freq data= customer order=freq;
+  Tables ContactMethod*IssueType*AgentExperience / norow nocol nopercent;
+  run;
+
+/* 2 Categorical Variables & 1 Quantitative Variable */
+
+/* Calculate descriptive statistics of CustomerSatisfaction_Score (quantitative variable) by IssueType and ContactMethod (2 categorical variables) */
+proc means data=customer;
+  class IssueType ContactMethod;
+  var CustomerSatisfaction_Score;
+run;
+
+/* Plot CustomerSatisfaction_Score (quantitative variable) by IssueType and ContactMethod (2 categorical variables) */
+proc sgpanel data=customer;
+panelby IssueType;
+vbox CustomerSatisfaction_Score/ category =ContactMethod;
+run;
+
+/* Calculate correlation coefficients between CustomerSatisfaction_Score and ResolutionTime_Minutes (2 quantitative variables) by ContactMethod (categorical variable) */
+/* Need to first sort data by ContactMethod (categorical variable) */
+proc sort data=customer;
+ by ContactMethod;
+ run;
+
+proc corr data=customer;
+  by ContactMethod;
+  var CustomerSatisfaction_Score ResolutionTime_Minutes;
+  run;
+ 
+  /* Calculate correlation coefficients between ResolutionTime_Minutes, CustomerSatisfaction_Score, and EscalationCount (3 quantitative variables) */
+proc corr data=customer;
+var ResolutionTime_Minutes CustomerSatisfaction_Score EscalationCount ;
+run;
+
+/* Plot ResolutionTime_Minutes, CustomerSatisfaction_Score, and EscalationCount  (3 quantitative variables) */
+proc sgplot data=customer;
+  scatter x=ResolutionTime_Minutes y=CustomerSatisfaction_Score / colorresponse=EscalationCount  colormodel=TwoColorRamp;
+run; 
+
+/* Calculate descriptive statistics of ResolutionTime_Minutes (quantitative variable) by ContactMethod (categorical variable) */
+proc means data=customer;
+   class ContactMethod;
+   var ResolutionTime_Minutes ;
+run;
+
+/* Plot ResolutionTime_Minutes (quantitative variable) by ContactMethod	 (categorical variable) */
+proc sgplot data=customer;
+   vbox ResolutionTime_Minutes / category=ContactMethod;
+run;
+
+/* Calculate descriptive statistics */
+proc means data=customer n nmiss mean std min median max;
+run;
