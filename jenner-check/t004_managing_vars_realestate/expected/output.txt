@@ -1,0 +1,82 @@
+
+  Obs  Property Type  Neighborhood Rating  Time on Market (days)  Renovation Status  Property Area (sqft)  Listing Price (000s)  Number of Bathrooms
+-----  -------------  -------------------  ---------------------  -----------------  --------------------  --------------------  -------------------
+    1  condo          4                                       30  renovated          950                                    210  2
+    2  house          3                                       45  original           1800                                   320  3
+    3  condo          5                                       20  renovated          1100                                   240  2
+    4  townhouse      4                                       60  original           1400                                   280  3
+    5  house          2                                       90  original           2200                                   410  4
+    6  condo          3                                       15  renovated          900                                    200  1
+    7  house          5                                       25  renovated          2600                                   520  4
+    8  townhouse      3                                       50  original           1500                                   300  2
+    9  condo          4                                       35  renovated          1050                                   230  2
+   10  house          4                                       40  renovated          2000                                   380  3
+
+... 10 more observations (showing 10 of 20)
+
+  Obs  Property Type  Property Area (sqft)  Listing Price (000s)  Number of Bathrooms
+-----  -------------  --------------------  --------------------  -------------------
+    1  condo          950                                    210  2
+    2  house          1800                                   320  3
+    3  condo          1100                                   240  2
+    4  townhouse      1400                                   280  3
+    5  house          2200                                   410  4
+    6  condo          900                                    200  1
+    7  house          2600                                   520  4
+    8  townhouse      1500                                   300  2
+    9  condo          1050                                   230  2
+   10  house          2000                                   380  3
+
+... 10 more observations (showing 10 of 20)
+
+  Obs  Property_Type  Property_Area  Listings_Price  Bathrooms
+-----  -------------  -------------  --------------  ---------
+    1  condo          950                       210  2
+    2  house          1800                      320  3
+    3  condo          1100                      240  2
+    4  townhouse      1400                      280  3
+    5  house          2200                      410  4
+    6  condo          900                       200  1
+    7  house          2600                      520  4
+    8  townhouse      1500                      300  2
+    9  condo          1050                      230  2
+   10  house          2000                      380  3
+
+... 10 more observations (showing 10 of 20)
+
+                                                  The MEANS Procedure
+
+ Variable              N             Mean         Std Dev         Minimum          Maximum
+ -----------------------------------------------------------------------------------------
+ Listings_Price       20      311.7500000     104.6457055     200.0000000      540.0000000
+ Property_Area        20     1556.5000000     581.2443548     900.0000000     2700.0000000
+ Bathrooms            20        2.4500000       0.9986833       1.0000000        4.0000000
+ -----------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : Property_Area
+
+                                   N
+        Property_Type            Obs              N           Mean        Std Dev        Minimum        Maximum
+        -------------------------------------------------------------------------------------------------------
+        condo                      8              8   1041.2500000    103.0169889    900.0000000   1200.0000000
+        house                      7              7   2257.1428571    325.8688021   1800.0000000   2700.0000000
+        townhouse                  5              5   1400.0000000     79.0569415   1300.0000000   1500.0000000
+        -------------------------------------------------------------------------------------------------------
+
+                    The CORR Procedure
+                2 Variables:    Property_Area   Listings_Price
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Property_Area         20  1556.50000  581.24435  31130.00000  900.00000  2700.00000
+Listings_Price        20   311.75000  104.64571   6235.00000  200.00000   540.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            Property_Area  Listings_Price
+--------  --------  --------
+Property_Area   1.00000   0.98984
+              .       <.0001
+Listings_Price   0.98984   1.00000
+            <.0001      .

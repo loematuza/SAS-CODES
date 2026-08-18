@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:05:00Z",
+  "_captured_run_id": "r_70daec9895dc4b37a256516c3280e672",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC STDIZE: Wrote 20 rows to behavior_standardized",
+    "NOTE: PROC PRINCOMP completed.",
+    "NOTE: Wrote behavior_outliers (2 rows, 5 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,111 @@
+
+  Obs  Car Type  Rental Location  Rental Purpose  Customer Satisfaction  Fuel Efficiency Rating  Vehicle Condition Rating  Distance Driven Miles  Rental Cost USD
+-----  --------  ---------------  --------------  ---------------------  ----------------------  ------------------------  ---------------------  ---------------
+    1         1                1               2                      4                       3                         3                    120  450.25
+    2         2                2               1                      3                       4                         4                    340  720.00
+    3         3                3               3                      5                       2                         5                     80  210.50
+    4         4                1               2                      4                       3                         3                    150  480.10
+    5         1                2               4                      2                       5                         2                    500  990.75
+    6         3                3               2                      5                       3                         4                     60  300.00
+    7         2                1               5                      1                       2                         1                    900  1500.00
+    8         4                2               1                      3                       4                         3                     40  150.00
+    9         1                3               2                      4                       4                         4                    200  600.00
+   10         3                1               3                      3                       3                         3                    100  350.00
+
+... 10 more observations (showing 10 of 20)
+
+  Obs  Car_Type  Rental_Location  Rental_Purpose  Customer_Satisfaction  Fuel_Efficiency  Vehicle_Condition  Distance_Driven  Rental_Cost
+-----  --------  ---------------  --------------  ---------------------  ---------------  -----------------  ---------------  -----------
+    1         1                1               2                      4                3                  3              120  450.25
+    2         2                2               1                      3                4                  4              340  720.00
+    3         3                3               3                      5                2                  5               80  210.50
+    4         4                1               2                      4                3                  3              150  480.10
+    5         1                2               4                      2                5                  2              500  990.75
+    6         3                3               2                      5                3                  4               60  300.00
+    7         2                1               5                      1                2                  1              900  1500.00
+    8         4                2               1                      3                4                  3               40  150.00
+    9         1                3               2                      4                4                  4              200  600.00
+   10         3                1               3                      3                3                  3              100  350.00
+
+... 10 more observations (showing 10 of 20)
+
+  Obs  Rental_Location  Car_Type  Rental_Purpose  Customer_Satisfaction  Fuel_Efficiency  Vehicle_Condition  Distance_Driven  Rental_Cost
+-----  ---------------  --------  --------------  ---------------------  ---------------  -----------------  ---------------  -----------
+    1  Downtown                1               2                      4                3                  3              120  450.25
+    2  Airport                 2               1                      3                4                  4              340  720.00
+    3  Suburb                  3               3                      5                2                  5               80  210.50
+    4  Downtown                4               2                      4                3                  3              150  480.10
+    5  Airport                 1               4                      2                5                  2              500  990.75
+    6  Suburb                  3               2                      5                3                  4               60  300.00
+    7  Downtown                2               5                      1                2                  1              900  1500.00
+    8  Airport                 4               1                      3                4                  3               40  150.00
+    9  Suburb                  1               2                      4                4                  4              200  600.00
+   10  Downtown                3               3                      3                3                  3              100  350.00
+
+... 10 more observations (showing 10 of 20)
+
+  Obs  Rental_Purpose  Rental_Location  Car_Type  Customer_Satisfaction  Fuel_Efficiency  Vehicle_Condition  Distance_Driven  Rental_Cost
+-----  --------------  ---------------  --------  ---------------------  ---------------  -----------------  ---------------  -----------
+    1  Leisure         Downtown                1                      4                3                  3              120  450.25
+    2  Business        Airport                 2                      3                4                  4              340  720.00
+    3  Relocation      Suburb                  3                      5                2                  5               80  210.50
+    4  Leisure         Downtown                4                      4                3                  3              150  480.10
+    5  Emergency       Airport                 1                      2                5                  2              500  990.75
+    6  Leisure         Suburb                  3                      5                3                  4               60  300.00
+    7  Other           Downtown                2                      1                2                  1              900  1500.00
+    8  Business        Airport                 4                      3                4                  3               40  150.00
+    9  Leisure         Suburb                  1                      4                4                  4              200  600.00
+   10  Relocation      Downtown                3                      3                3                  3              100  350.00
+
+... 10 more observations (showing 10 of 20)
+
+                                                  The MEANS Procedure
+
+ Variable                     N            Mean         Std Dev        Minimum         Maximum
+ ---------------------------------------------------------------------------------------------
+ Car_Type                    20       2.3500000       1.1367081      1.0000000       4.0000000
+ Customer_Satisfaction       20       3.5500000       1.2763022      1.0000000       5.0000000
+ Fuel_Efficiency             20       3.2500000       1.1180340      1.0000000       5.0000000
+ Vehicle_Condition           20       3.2500000       1.1641577      1.0000000       5.0000000
+ Distance_Driven             20     265.0000000     265.7363157     30.0000000     900.0000000
+ ---------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Rental_Cost
+
+                                    N
+        Rental_Purpose            Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------------
+        Business                    4              4    575.0000000    288.2707061    150.0000000    780.0000000
+        Emergency                   2              2   1095.3750000    147.9620940    990.7500000   1200.0000000
+        Leisure                     9              9    402.2611111    146.7119026    180.0000000    610.0000000
+        Other                       2              2   1450.0000000     70.7106781   1400.0000000   1500.0000000
+        Relocation                  3              3    273.5000000     70.7230514    210.5000000    350.0000000
+        --------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : Vehicle_Condition
+
+                                     N
+        Rental_Location            Obs              N           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------------------
+        Airport                      6              6      3.5000000      1.0488088      2.0000000      5.0000000
+        Downtown                     7              7      2.8571429      0.8997354      1.0000000      4.0000000
+        Suburb                       7              7      3.4285714      1.5118579      1.0000000      5.0000000
+        ---------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+                                          Analysis Variable : Fuel_Efficiency
+
+                              N
+        Car_Type            Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------
+        1                     6              6      4.0000000      0.8944272      3.0000000      5.0000000
+        2                     5              5      3.4000000      1.1401754      2.0000000      5.0000000
+        3                     5              5      2.8000000      0.8366600      2.0000000      4.0000000
+        4                     4              4      2.5000000      1.2909944      1.0000000      4.0000000
+        --------------------------------------------------------------------------------------------------
+

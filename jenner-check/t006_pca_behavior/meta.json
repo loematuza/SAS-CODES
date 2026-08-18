@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_pca_behavior",
+  "source_file": "PCA Application-Exercise-Start (2).sas",
+  "source_blob_sha": "80505720da928a6c426eb87172a39501bed6564b",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (customer behavior data) from the PCA integration exercise: PROC STDIZE, PROC PRINCOMP (unrestricted, then n=4 with a score plot), extreme-outlier extraction, outlier removal, and a re-run of standardize+PRINCOMP on the cleaned data. Original used proc import from a hardcoded /home/u63994267/... path and flagged 5 specific row numbers as outliers in a 1000+-row dataset; replaced with an inline datalines sample (20 rows, 2 deliberately extreme) with the outlier row numbers adjusted to this bundle's row count (19, 20). Standardize/PCA logic unchanged; re-running PCA after removing the two outliers raises the first-two-component cumulative variance from 86.7% to 98.7%, mirroring the original's outlier-distorts-variance narrative."
+}

@@ -1,0 +1,45 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA supplier
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote supplier (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=supplier
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC CONTENTS data=supplier
+
+NOTE: PROC CONTENTS completed: 20 observations, 5 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA supplier
+
+
+NOTE: Read 20 rows from supplier.
+NOTE: Wrote supplier (19 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC STDIZE data=supplier
+
+NOTE: PROC STDIZE: Wrote 19 rows to supplier_standardized
+NOTE: PROC PRINT data=supplier_standardized
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC CLUSTER data=supplier_standardized method=Ward
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: ODS plot written: cluster_dendrogram.spec.json
+NOTE: PROC CLUSTER ODS Graphics generated.
+NOTE: PROC CLUSTER: 19 observations, 0 variables clustered using Ward method
+NOTE: PROC TREE data=supplier_cluster
+
+NOTE: PROC TREE: Extracted 3 clusters using Python/scipy
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,42 @@
+
+  Obs  ProductID  ProductCategory  WarehouseLocation  UnitsSold  AverageDaysInInventory
+-----  ---------  ---------------  -----------------  ---------  ----------------------
+    1  P001       Toys             North                    120                     1.2
+    2  P002       Toys             East                     340                     5.5
+    3  P003       Toys             South                    450                      12
+    4  P004       Toys             North                    610                      20
+    5  P005       Toys             East                     300                      30
+    6  P006       Toys             South                    450                      45
+    7  P007       Electronics      North                    880                      60
+    8  P008       Electronics      East                     220                      75
+    9  P009       Electronics      South                    410                      90
+   10  P010       Electronics      North                    500                     110
+
+... 10 more observations (showing 10 of 20)
+
+                                                  The MEANS Procedure
+
+ Variable                      N   N Miss            Mean         Std Dev        Minimum          Median         Maximum
+ -----------------------------------------------------------------------------------------------------------------------
+ UnitsSold                    20        0     404.0000000     204.9749664     90.0000000     410.0000000     880.0000000
+ AverageDaysInInventory       20        0     142.4350000     116.5447972      1.2000000     120.0000000     365.0000000
+ -----------------------------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                  Cumulative
+WarehouseLocation    Frequency    Frequency
+-----------------------------------------------
+North                        7            7
+East                         6           13
+South                        6           19
+West                         1           20
+
+                                Cumulative
+ProductCategory    Frequency    Frequency
+---------------------------------------------
+Toys                       6            6
+Clothing                   4           10
+Electronics                4           14
+Books                      3           17
+SportingGoods              3           20
