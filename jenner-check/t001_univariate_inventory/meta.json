@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_univariate_inventory",
+  "source_file": "Univariate Analysis-Exercise-Start (1).sas",
+  "source_blob_sha": "dc6754bfb6cf5632c1540a762047a1892dde0f83",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (product inventory data) from the univariate analysis exercise: PROC PRINT/MEANS/FREQ plus four PROC SGPLOT calls (vbar x2, histogram x2). Original used proc import from a hardcoded /home/u63994267/... path; replaced with an inline datalines sample (20 rows) matching the same 5 columns and roughly the documented value ranges (AverageDaysInInventory 1.2-365, Toys most frequent category, West least frequent warehouse). PROC options and logic unchanged."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_managing_vars_realestate",
+  "source_file": "L.M Managing Variables-Exercise-Start.sas",
+  "source_blob_sha": "c7aae8f904b9e90adee2206bf50c59416648c523",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (real estate listings data) from the managing-variables exercise: DROP unused name-literal columns, RENAME to plain identifiers, input(...,best32.) numeric conversion, grouped PROC MEANS, PROC CORR, PROC SGPLOT scatter, and a closing PROC EXPORT to CSV. Original used proc import from a hardcoded /home/u63994267/... path and exported to another hardcoded path; replaced with an inline datalines sample (20 rows) and the export redirected to a relative work-directory filename. Drop/rename/convert/means/corr/sgplot logic unchanged."
+}

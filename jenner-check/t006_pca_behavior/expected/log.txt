@@ -1,0 +1,108 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA behavior
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote behavior (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=behavior
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC CONTENTS data=behavior
+
+NOTE: PROC CONTENTS completed: 20 observations, 5 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC STDIZE data=behavior
+
+NOTE: PROC STDIZE: Wrote 20 rows to behavior_standardized
+NOTE: PROC PRINT data=behavior_standardized
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: PROC PRINCOMP data=behavior_standardized
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=2.730022  Proportion=0.5460  Cumulative=0.5460
+NOTE:   Prin2: Eigenvalue=1.605703  Proportion=0.3211  Cumulative=0.8671
+NOTE:   Prin3: Eigenvalue=0.588375  Proportion=0.1177  Cumulative=0.9848
+NOTE:   Prin4: Eigenvalue=0.075791  Proportion=0.0152  Cumulative=1.0000
+NOTE:   Prin5: Eigenvalue=0.000109  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5
+NOTE:   CustomerID      0.334482    0.412648    0.845868   -0.048256   -0.004764
+NOTE:   PurchaseFreq    0.576557   -0.222431   -0.107201    0.286685   -0.724172
+NOTE:   AvgSpend        0.560869   -0.283627   -0.058892    0.362242    0.685780
+NOTE:   WebVisits      -0.038327    0.753226   -0.319508    0.573534    0.012478
+NOTE:   LoyaltyScore   -0.489552   -0.363940    0.409221    0.674776   -0.071424
+NOTE: Number of Observations: 20
+NOTE: Analysis based on Correlation Matrix
+NOTE: Wrote behavior_pca (20 rows, 10 columns).
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC PRINCOMP data=behavior_standardized
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=2.730022  Proportion=0.5460  Cumulative=0.5460
+NOTE:   Prin2: Eigenvalue=1.605703  Proportion=0.3211  Cumulative=0.8671
+NOTE:   Prin3: Eigenvalue=0.588375  Proportion=0.1177  Cumulative=0.9848
+NOTE:   Prin4: Eigenvalue=0.075791  Proportion=0.0152  Cumulative=1.0000
+NOTE:   Prin5: Eigenvalue=0.000109  Proportion=0.0000  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4
+NOTE:   CustomerID      0.334482    0.412648    0.845868   -0.048256
+NOTE:   PurchaseFreq    0.576557   -0.222431   -0.107201    0.286685
+NOTE:   AvgSpend        0.560869   -0.283627   -0.058892    0.362242
+NOTE:   WebVisits      -0.038327    0.753226   -0.319508    0.573534
+NOTE:   LoyaltyScore   -0.489552   -0.363940    0.409221    0.674776
+NOTE: Number of Observations: 20
+NOTE: Analysis based on Correlation Matrix
+NOTE: Wrote behavior_pca (20 rows, 9 columns).
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: DATA behavior_outliers
+
+
+NOTE: Read 20 rows from behavior.
+NOTE: Wrote behavior_outliers (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=behavior_outliers
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+NOTE: DATA behavior_clean
+
+
+NOTE: Read 20 rows from behavior.
+NOTE: Wrote behavior_clean (18 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC STDIZE data=behavior_clean
+
+NOTE: PROC STDIZE: Wrote 18 rows to behavior_clean_standardized
+NOTE: PROC PRINCOMP data=behavior_clean_standardized
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=3.952016  Proportion=0.7904  Cumulative=0.7904
+NOTE:   Prin2: Eigenvalue=0.981621  Proportion=0.1963  Cumulative=0.9867
+NOTE:   Prin3: Eigenvalue=0.046525  Proportion=0.0093  Cumulative=0.9960
+NOTE:   Prin4: Eigenvalue=0.016540  Proportion=0.0033  Cumulative=0.9993
+NOTE:   Prin5: Eigenvalue=0.003298  Proportion=0.0007  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5
+NOTE:   CustomerID      0.085877    0.994470    0.001960    0.060194   -0.005196
+NOTE:   PurchaseFreq    0.496826   -0.088563    0.397321    0.753523    0.140209
+NOTE:   AvgSpend        0.497219   -0.007013    0.594882   -0.622209   -0.108142
+NOTE:   WebVisits       0.499181   -0.049212   -0.489188    0.055392   -0.711353
+NOTE:   LoyaltyScore    0.499380   -0.026730   -0.498941   -0.195873    0.680144
+NOTE: Number of Observations: 18
+NOTE: Analysis based on Correlation Matrix
+NOTE: Wrote behavior_clean_pca (18 rows, 10 columns).
+NOTE: PROC PRINCOMP completed.

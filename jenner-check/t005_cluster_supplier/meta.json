@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cluster_supplier",
+  "source_file": "Cluster Creation-Exercise-Start (1).sas",
+  "source_blob_sha": "fa532fd1bbac7e16aaf48dcf86b1dd7a786a13bc",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (supplier data) from the cluster-creation exercise: missing-value count via PROC MEANS nmiss, cmiss()-based row filter, PROC STDIZE standardization, PROC CLUSTER (Ward method), PROC TREE cluster extraction (n=3), and a PROC FREQ cluster-size tally. Original used proc import from a hardcoded /home/u63994267/... path; replaced with an inline datalines sample (20 rows, one with a deliberately missing CostIndex value to exercise the same cmiss() filter) with three naturally separable delivery/quality/cost tiers. Preprocessing/clustering logic unchanged. Observed a cosmetic log line ('0 variables clustered') that doesn't match the 5 columns actually used -- output and cluster counts (7/6/6 split) are correct, so this wasn't filed as a bug."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:00:00Z",
+  "_captured_run_id": "r_4899b6e265e14ef8872a3007504d06d6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC STDIZE: Wrote 19 rows to supplier_standardized",
+    "NOTE: PROC TREE: Extracted 3 clusters using Python/scipy",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,63 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA RealEstate
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote RealEstate (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=RealEstate
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA RealEstate
+
+
+NOTE: Read 20 rows from RealEstate.
+NOTE: Wrote RealEstate (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=RealEstate
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: DATA RealEstate
+
+
+NOTE: Read 20 rows from RealEstate.
+NOTE: Wrote RealEstate (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=RealEstate
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: DATA RealEstate
+
+
+NOTE: Read 20 rows from RealEstate.
+NOTE: Wrote RealEstate (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA RealEstate
+
+
+NOTE: Read 20 rows from RealEstate.
+NOTE: Wrote RealEstate (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=RealEstate
+
+NOTE: PROC SGPLOT data=RealEstate
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC EXPORT data=RealEstate outfile=RealEstate-Final.csv
+
+NOTE: Exported 20 rows to RealEstate-Final.csv.

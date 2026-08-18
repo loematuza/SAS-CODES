@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_recoding_rental",
+  "source_file": "L.M Recoding Data-Exercise-Start (1).sas",
+  "source_blob_sha": "5f6ca9e3abfb40ec81771465b25f77b64cb3575f",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (rental car data) from the recoding exercise: name-literal ('...'n) variable rename, IF/ELSE IF recoding chains from coded integers to text labels, DROP+RENAME via a _temp variable, and input(...,best32.) numeric conversion of a text-typed cost column, followed by grouped PROC MEANS. Original used proc import from a hardcoded /home/u63994267/... path with raw CSV headers containing spaces; replaced with an inline datalines sample (20 rows) built with the same name-literal columns. From the 'Rename variables' step onward this is the original code unchanged."
+}

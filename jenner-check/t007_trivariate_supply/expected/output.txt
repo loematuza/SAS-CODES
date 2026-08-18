@@ -1,0 +1,164 @@
+
+  Obs  ProductType  ShippingMethod  SupplierRegion  DefectRate  LeadTime  OrderFrequency
+-----  -----------  --------------  --------------  ----------  --------  --------------
+    1  Apparel      sea             SouthAmerica           2.1        25              18
+    2  Apparel      sea             SouthAmerica           2.3        27              19
+    3  Apparel      air             SouthAmerica           3.5         8              22
+    4  Apparel      sea             Asia                   1.9        30              16
+    5  Electronic   air             Asia                   5.5         7              12
+    6  Electronic   air             Asia                   5.8         6              11
+    7  Electronic   sea             Asia                   3.2        28              14
+    8  Electronic   air             Europe                 5.2         9              13
+    9  Furniture    sea             Europe                   2        32              20
+   10  Furniture    road            Europe                 1.5        12              25
+
+... 10 more observations (showing 10 of 20)
+
+                                                   The FREQ Procedure
+
+Controlling for ProductType=Apparel
+
+Table of ShippingMethod by SupplierRegion
+
+ShippingMethod |        Asia |SouthAmerica |      Europe |        Total
+---------------+-------------+-------------+-------------+-------------
+sea            |           1 |           3 |           1 |            5
+---------------+-------------+-------------+-------------+-------------
+air            |           0 |           1 |           0 |            1
+---------------+-------------+-------------+-------------+-------------
+road           |           1 |           0 |           0 |            1
+---------------+-------------+-------------+-------------+-------------
+Total          |           2 |           4 |           1 |            7
+
+
+Controlling for ProductType=Electronic
+
+Table of ShippingMethod by SupplierRegion
+
+ShippingMethod |        Asia |SouthAmerica |      Europe |        Total
+---------------+-------------+-------------+-------------+-------------
+sea            |           1 |           1 |           0 |            2
+---------------+-------------+-------------+-------------+-------------
+air            |           2 |           1 |           1 |            4
+---------------+-------------+-------------+-------------+-------------
+road           |           0 |           0 |           1 |            1
+---------------+-------------+-------------+-------------+-------------
+Total          |           3 |           2 |           2 |            7
+
+
+Controlling for ProductType=Furniture
+
+Table of ShippingMethod by SupplierRegion
+
+ShippingMethod |        Asia |SouthAmerica |      Europe |        Total
+---------------+-------------+-------------+-------------+-------------
+sea            |           1 |           0 |           1 |            2
+---------------+-------------+-------------+-------------+-------------
+air            |           0 |           0 |           1 |            1
+---------------+-------------+-------------+-------------+-------------
+road           |           1 |           1 |           1 |            3
+---------------+-------------+-------------+-------------+-------------
+Total          |           2 |           1 |           3 |            6
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : DefectRate
+
+                                                 N
+        ProductType  ShippingMethod            Obs              N           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------------------------------
+        Apparel      air                         1              1      3.5000000              .      3.5000000      3.5000000
+        Apparel      road                        1              1      2.5000000              .      2.5000000      2.5000000
+        Apparel      sea                         5              5      2.1000000      0.1581139      1.9000000      2.3000000
+        Electronic   air                         4              4      5.5250000      0.2500000      5.2000000      5.8000000
+        Electronic   road                        1              1      4.0000000              .      4.0000000      4.0000000
+        Electronic   sea                         2              2      3.1000000      0.1414214      3.0000000      3.2000000
+        Furniture    air                         1              1      2.6000000              .      2.6000000      2.6000000
+        Furniture    road                        3              3      1.6000000      0.1000000      1.5000000      1.7000000
+        Furniture    sea                         2              2      1.9000000      0.1414214      1.8000000      2.0000000
+        ---------------------------------------------------------------------------------------------------------------------
+
+                    The CORR Procedure
+                    2 Variables:    DefectRate   LeadTime
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+DefectRate         6   4.70000   1.32363  28.20000   2.60000   5.80000
+LeadTime           6   7.83333   1.47196  47.00000   6.00000  10.00000
+   Pearson Correlation Coefficients, N = 6
+          Prob > |r| under H0: Rho=0
+            DefectRate  LeadTime
+--------  --------  --------
+DefectRate   1.00000  -0.78015
+              .       0.0672
+LeadTime  -0.78015   1.00000
+            0.0672      .
+                    The CORR Procedure
+                    2 Variables:    DefectRate   LeadTime
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+DefectRate         5   2.26000   1.05024  11.30000   1.50000   4.00000
+LeadTime           5  13.40000   1.14018  67.00000  12.00000  15.00000
+   Pearson Correlation Coefficients, N = 5
+          Prob > |r| under H0: Rho=0
+            DefectRate  LeadTime
+--------  --------  --------
+DefectRate   1.00000   0.14197
+              .       0.8199
+LeadTime   0.14197   1.00000
+            0.8199      .
+                    The CORR Procedure
+                    2 Variables:    DefectRate   LeadTime
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+DefectRate         9   2.27778   0.49188   20.50000   1.80000   3.20000
+LeadTime           9  28.00000   2.73861  252.00000  24.00000  32.00000
+   Pearson Correlation Coefficients, N = 9
+          Prob > |r| under H0: Rho=0
+            DefectRate  LeadTime
+--------  --------  --------
+DefectRate   1.00000  -0.07424
+              .       0.8495
+LeadTime  -0.07424   1.00000
+            0.8495      .
+                    The CORR Procedure
+            3 Variables:    LeadTime   DefectRate   OrderFrequency
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+LeadTime              20  18.30000   9.45961  366.00000   6.00000  32.00000
+DefectRate            20   3.00000   1.44877   60.00000   1.50000   5.80000
+OrderFrequency        20  17.35000   4.42808  347.00000  10.00000  25.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            LeadTime  DefectRate  OrderFrequency
+--------  --------  --------  --------
+LeadTime   1.00000  -0.61215   0.18583
+              .       0.0041    0.4328
+DefectRate  -0.61215   1.00000  -0.79826
+            0.0041      .       <.0001
+OrderFrequency   0.18583  -0.79826   1.00000
+            0.4328    <.0001      .
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : LeadTime
+
+                                    N
+        ShippingMethod            Obs              N           Mean        Std Dev        Minimum        Maximum
+        --------------------------------------------------------------------------------------------------------
+        air                         6              6      7.8333333      1.4719601      6.0000000     10.0000000
+        road                        5              5     13.4000000      1.1401754     12.0000000     15.0000000
+        sea                         9              9     28.0000000      2.7386128     24.0000000     32.0000000
+        --------------------------------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable              N   N Miss           Mean        Std Dev        Minimum         Median        Maximum
+ -----------------------------------------------------------------------------------------------------------
+ DefectRate           20        0      3.0000000      1.4487744      1.5000000      2.4000000      5.8000000
+ LeadTime             20        0     18.3000000      9.4596094      6.0000000     14.5000000     32.0000000
+ OrderFrequency       20        0     17.3500000      4.4280803     10.0000000     18.0000000     25.0000000
+ -----------------------------------------------------------------------------------------------------------
+

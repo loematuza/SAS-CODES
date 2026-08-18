@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_trivariate_supply",
+  "source_file": "L.M Trivariate Analysis-Exercise-Start (1).sas_",
+  "source_blob_sha": "d8d236f7cf9f40ee59a89f15aecf43676c25639c",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (supply chain data) from the trivariate analysis exercise: three-way PROC FREQ (ProductType*ShippingMethod*SupplierRegion), grouped PROC MEANS (2 class variables), PROC SGPANEL, PROC SORT followed by BY-group PROC CORR, a colorresponse PROC SGPLOT scatter, and further grouped PROC MEANS/PROC SGPLOT vbox calls. Original used proc import from a hardcoded /home/u63994267/... path; replaced with an inline datalines sample (20 rows) with the same 6 columns. Logic and PROC options unchanged from the original; BY-group PROC CORR correctly produced 3 separate correlation tables (one per ShippingMethod)."
+}

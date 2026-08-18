@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bivariate_hotel",
+  "source_file": "Bivariate Analysis-Exercise-Start (1).sas",
+  "source_blob_sha": "81410ae270bde499b36ade0abd4faf3a4bc27b00",
+  "source_commit": "d4d23e7415cdb625c4ed113a33ad8500c055dbb2",
+  "notes": "Problem 1 (hotel bookings data) from the bivariate analysis exercise: PROC FREQ two-way table, PROC MEANS by class, PROC SGPLOT vbox, PROC CORR, PROC SGPLOT scatter. Original used proc import from a hardcoded /home/u63994267/... path; replaced with an inline datalines sample (20 rows) matching the same 4 columns and the documented relationship direction (StayDuration negatively correlated with CancellationRate, Suite least frequent room type, Agency longest average stay). PROC options and logic unchanged."
+}
